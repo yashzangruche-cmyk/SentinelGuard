@@ -1,0 +1,1 @@
+Place your creditcard.csv file in this folder. It must contain a binary Class column (0=legitimate, 1=fraud) and numeric feature columns.
